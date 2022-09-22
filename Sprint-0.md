@@ -3,9 +3,10 @@
 ***
 
 ## **Reunión 1:**
-- Hicimos una idea de lo que realizaremos en pagina web, buscamos un diseño o mapa de sitio y rellenamos respecto de los posibles datos futuros, dividimos en 2 grupos para diseño y back**
+- Hicimos una idea general de lo que realizaremos en la página web.
+- Hicimos el mapa de sitio: (Acá poner la imagen que hicimos...)
 - Se dividen dos grupos: requerimientos y diseño.
-- 
+_Fecha_: 21/09/2022
 
 ## **Reunión 2:**
 ## **Reunión 3:**
