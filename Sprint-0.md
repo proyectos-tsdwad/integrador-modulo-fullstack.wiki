@@ -9,5 +9,9 @@
 _Fecha_: 21/09/2022
 
 ## **Reunión 2:**
+- Se plantearon las distintas historias de usuarios y las diversas posibles soluciones.
+- Se habló de las posibles formas de diseño y maquetación
+Fecha 27/09/2022
+
 ## **Reunión 3:**
 ## **Reunión 4:**
