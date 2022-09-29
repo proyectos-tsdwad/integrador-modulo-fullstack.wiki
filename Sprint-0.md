@@ -14,7 +14,8 @@
 - Se creo carpeta de documentación y se subio el formulario a completar del proyecto
 
 
-## **Reunión 3:**
+## **Reunión 3:** Fecha 28/09/2022**
 - Especificaciones del requisitos de software 
-- Idea y opiones del diseño 
+- Idea y opiniones del diseño 
+
 ## **Reunión 4:**
