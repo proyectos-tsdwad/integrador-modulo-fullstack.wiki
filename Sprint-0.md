@@ -15,4 +15,6 @@
 
 
 ## **Reunión 3:**
+- Especificaciones del requisitos de software 
+- Idea y opiones del diseño 
 ## **Reunión 4:**
