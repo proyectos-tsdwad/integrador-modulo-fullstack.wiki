@@ -17,5 +17,6 @@
 ## **Reunión 3:** Fecha 28/09/2022
 - Especificaciones del requisitos de software 
 - Idea y opiniones del diseño 
+- Primer apunte de especificaciones de software
 
 ## **Reunión 4:**
