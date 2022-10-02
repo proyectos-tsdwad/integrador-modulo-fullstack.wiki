@@ -14,9 +14,13 @@
 - Se creo carpeta de documentación y se subio el formulario a completar del proyecto
 
 
-## **Reunión 3:** Fecha 28/09/2022
+## **Reunión 3:** Fecha 28/09/2022 
 - Especificaciones del requisitos de software 
 - Idea y opiniones del diseño 
 - Primer apunte de especificaciones de software
 
-## **Reunión 4:**
+## **Reunión 4:** 1/10/2022
+- Compleatar las especificaciones de requisitos de software 
+- Points de las historias para clasificarlas 
+- Idea y opiniones del diseño 
+- Restricciones de uso de commits en git y uso de ramas 
