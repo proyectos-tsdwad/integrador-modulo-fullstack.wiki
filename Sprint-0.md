@@ -45,8 +45,8 @@ Acordar tiempos máximos para cada tema a discutir, con la posibilidad de implem
 
 
 * **Planning:**
-1. Se refinó el product backlog, teniendo claras y detalladas las historias de usuarios.
-2. Se estableció la estimación del puntaje para cada una de las historias de usuarios que se redactaron y revisaron por el equipo de trabajo.  
-3. Se establecieron los puntajes de las historias desde la que menos hasta mas tiempo nos va ha tomar realizar, proporcionales a los esfuerzos requeridos.
-4. Se definió el tiempo del sprint.
-5. Se determinó la división de tareas para cada historia de usuario estimando su duración.
+   + Se refinó el product backlog, teniendo claras y detalladas las historias de usuarios.
+   + Se estableció la estimación del puntaje para cada una de las historias de usuarios que se redactaron y revisaron por el equipo de trabajo.  
+   + Se establecieron los puntajes de las historias desde la que menos hasta mas tiempo nos va ha tomar realizar, proporcionales a los esfuerzos requeridos.
+   + Se definió el tiempo del sprint.
+   + Se determinó la división de tareas para cada historia de usuario estimando su duración.
