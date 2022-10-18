@@ -31,8 +31,8 @@ Se menciona además que es importante que todos los miembros participen activame
 
 **Plan de acción**
 Creemos que debemos tomar acción en los siguientes puntos:
-Establecer días donde se puedan resolver inconvenientes con el código, creemos que va a mejorar la comunicación entre los miembros del equipo y mejorará la organización para poder finalizar las tareas asignadas en el tiempo adecuado.
-Informar con claridad y transparencia los bloqueantes que se presentan al momento de resolver una tarea.
-Programación de a pares, creemos que es un recurso que nos puede servir para solucionar los inconvenientes que detectamos y actuar sobre los bloqueantes.
+- Establecer días donde se puedan resolver inconvenientes con el código, creemos que va a mejorar la comunicación entre los miembros del equipo y mejorará la organización para poder finalizar las tareas asignadas en el tiempo adecuado.
+- Informar con claridad y transparencia los bloqueantes que se presentan al momento de resolver una tarea.
+- Programación de a pares, creemos que es un recurso que nos puede servir para solucionar los inconvenientes que detectamos y actuar sobre los bloqueantes.
 
 
