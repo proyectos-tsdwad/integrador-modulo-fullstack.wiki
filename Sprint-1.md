@@ -1,13 +1,16 @@
 # Ceremonias de Scrum
 
 ## Sprint Planning Meeting
-...
+
+   + Se refinó el product backlog, teniendo claras y detalladas las historias de usuarios.
+   + Se estableció la estimación del puntaje para cada una de las historias de usuarios que se redactaron y revisaron por el equipo de trabajo.  
+   + Se establecieron los puntajes de las historias desde la que menos hasta mas tiempo nos va a tomar realizar, proporcionales a los esfuerzos requeridos.
+   + Se definió el tiempo del sprint.
+   + Se determinó la división de tareas para cada historia de usuario estimando su duración.
 
 ## Daily Scrum Meeting
 ### Reunión 1: Fecha
-- 
-- 
-- 
+
 ### Reunión 2: Fecha
 - 
 - 
