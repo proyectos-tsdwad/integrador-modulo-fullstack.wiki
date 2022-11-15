@@ -1,5 +1,7 @@
 # Proyecto Integrador del Módulo Desarrollador Fullstack
 Esta wiki contiene información de la evolución del desarrollo del proyecto integrador del grupo nº 16.  
+![image](https://user-images.githubusercontent.com/69865928/201801256-fd17a0c4-1c37-4a89-ba09-2025936ef79a.png)
+
 
 ## Tecnicatura en Desarrollo Web y Aplicaciones Digitales - ISPC  
 
