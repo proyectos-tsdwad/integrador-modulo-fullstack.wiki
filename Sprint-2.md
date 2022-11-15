@@ -22,10 +22,10 @@ Sprint Planning Meeting
 - Se conversó sobre wordpress institucional.
 
 ## Sprint Review Meeting
-
+Se efectuó la review con los miembros del equipo mediante una llamada virtual donde se realizó una revisión de lo desarrollado durante el sprint, se evaluó el incremento generado lo cual nos permitió tener una visión más clara del lugar donde nos encontramos como equipo, se visualizaron los bloqueantes que tuvimos durante el sprint. Fue muy favorable la ceremonia debido a que nos permitió analizar el progreso y los pasos que debemos seguir para llegar a cumplir el objetivo que tenemos como equipo y lograr desarrollar todas las funcionalidades que nos propusimos en un principio para lograr un Sitio Web destacable.
 
 ## Sprint Retrospective Meeting
-
+Se realizó la ceremonia retrospectiva junto a los miembros del equipo para concluir el Sprint, utilizamos un tablero similar al sugerido por los docentes. A continuación encontrarán [Link del tablero](https://miro.com/app/board/uXjVPDxIwo0=/) utilizado en donde cada uno pudo expresar sus opiniones y en base a las mismas llegamos a las siguientes conclusiones:
 **¿Qué funcionó?**
 
 **¿Qué podemos mejorar?**
